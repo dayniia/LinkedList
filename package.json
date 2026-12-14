@@ -1,17 +1,17 @@
 {
-  "name": "LinkedList",
-  "version": "1.0.0",
+  "name": "linkedlist",
+  "version": "0.0.0",
   "private": true,
-  "description": "",
-  "main": "index.js",
-  "scripts": {
-  },
-  "keywords": [],
-  "author": "",
-  "license": "ISC",
+  "description": "A social platform to log, review and annotate research papers and short reads",
   "type": "module",
+  "scripts": {
+    "typecheck": "pnpm -r typecheck"
+  },
   "engines": {
     "node": ">=20"
+  },
+  "devDependencies": {
+    "@types/node": "^26.6.12",
+    "typescript": "^7.0.2"
   }
-
 }
