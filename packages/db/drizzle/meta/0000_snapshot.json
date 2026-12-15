@@ -117,12 +117,8 @@
           "name": "reads_user_id_users_id_fk",
           "tableFrom": "reads",
           "tableTo": "users",
-          "columnsFrom": [
-            "user_id"
-          ],
-          "columnsTo": [
-            "id"
-          ],
+          "columnsFrom": ["user_id"],
+          "columnsTo": ["id"],
           "onDelete": "cascade",
           "onUpdate": "no action"
         },
@@ -130,12 +126,8 @@
           "name": "reads_work_id_works_id_fk",
           "tableFrom": "reads",
           "tableTo": "works",
-          "columnsFrom": [
-            "work_id"
-          ],
-          "columnsTo": [
-            "id"
-          ],
+          "columnsFrom": ["work_id"],
+          "columnsTo": ["id"],
           "onDelete": "restrict",
           "onUpdate": "no action"
         }
@@ -145,10 +137,7 @@
         "reads_user_work_unique": {
           "name": "reads_user_work_unique",
           "nullsNotDistinct": false,
-          "columns": [
-            "user_id",
-            "work_id"
-          ]
+          "columns": ["user_id", "work_id"]
         }
       },
       "policies": {},
@@ -235,12 +224,8 @@
           "name": "sessions_user_id_users_id_fk",
           "tableFrom": "sessions",
           "tableTo": "users",
-          "columnsFrom": [
-            "user_id"
-          ],
-          "columnsTo": [
-            "id"
-          ],
+          "columnsFrom": ["user_id"],
+          "columnsTo": ["id"],
           "onDelete": "cascade",
           "onUpdate": "no action"
         }
@@ -250,9 +235,7 @@
         "sessions_token_hash_unique": {
           "name": "sessions_token_hash_unique",
           "nullsNotDistinct": false,
-          "columns": [
-            "token_hash"
-          ]
+          "columns": ["token_hash"]
         }
       },
       "policies": {},
@@ -322,16 +305,12 @@
         "users_email_unique": {
           "name": "users_email_unique",
           "nullsNotDistinct": false,
-          "columns": [
-            "email"
-          ]
+          "columns": ["email"]
         },
         "users_username_unique": {
           "name": "users_username_unique",
           "nullsNotDistinct": false,
-          "columns": [
-            "username"
-          ]
+          "columns": ["username"]
         }
       },
       "policies": {},
@@ -427,23 +406,17 @@
         "works_url_unique": {
           "name": "works_url_unique",
           "nullsNotDistinct": false,
-          "columns": [
-            "url"
-          ]
+          "columns": ["url"]
         },
         "works_doi_unique": {
           "name": "works_doi_unique",
           "nullsNotDistinct": false,
-          "columns": [
-            "doi"
-          ]
+          "columns": ["doi"]
         },
         "works_arxiv_id_unique": {
           "name": "works_arxiv_id_unique",
           "nullsNotDistinct": false,
-          "columns": [
-            "arxiv_id"
-          ]
+          "columns": ["arxiv_id"]
         }
       },
       "policies": {},
@@ -460,19 +433,12 @@
     "public.read_status": {
       "name": "read_status",
       "schema": "public",
-      "values": [
-        "want_to_read",
-        "reading",
-        "read"
-      ]
+      "values": ["want_to_read", "reading", "read"]
     },
     "public.work_type": {
       "name": "work_type",
       "schema": "public",
-      "values": [
-        "paper",
-        "article"
-      ]
+      "values": ["paper", "article"]
     }
   },
   "schemas": {},

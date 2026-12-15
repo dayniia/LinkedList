@@ -16,7 +16,8 @@
     "db:psql": "docker compose exec db psql -U linkedlist -d linkedlist",
     "db:generate": "pnpm --filter @linkedlist/db generate",
     "db:migrate": "pnpm --filter @linkedlist/db migrate",
-    "db:studio": "pnpm --filter @linkedlist/db studio"
+    "db:studio": "pnpm --filter @linkedlist/db studio",
+    "dev:api": "pnpm --filter @linkedlist/api dev"
   },
   "engines": {
     "node": ">=20"
