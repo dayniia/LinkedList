@@ -1,1 +1,3 @@
-export const DB_PLACEHOLDER = true;
+export * from "./schema";
+export { createDb } from "./client";
+export type { Database } from "./client";

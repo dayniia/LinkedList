@@ -13,7 +13,10 @@
     "db:up": "docker compose up -d",
     "db:down": "docker compose down",
     "db:logs": "docker compose logs -f db",
-    "db:psql": "docker compose exec db psql -U linkedlist -d linkedlist"
+    "db:psql": "docker compose exec db psql -U linkedlist -d linkedlist",
+    "db:generate": "pnpm --filter @linkedlist/db generate",
+    "db:migrate": "pnpm --filter @linkedlist/db migrate",
+    "db:studio": "pnpm --filter @linkedlist/db studio"
   },
   "engines": {
     "node": ">=20"
